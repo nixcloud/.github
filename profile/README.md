@@ -30,4 +30,4 @@ Most of our work is developed in the open. We welcome developers, contributors, 
 - 🐙 [Explore our GitHub repositories](https://github.com/nixcloud)
 - 🌐 [Visit nixcloud.io](https://nixcloud.io)
 - 💰 [Sponsors](https://github.com/sponsors/nixcloud)
-- 💰 [Patreon](patreon.com/nixcloud)
+- 💰 [Patreon](https://patreon.com/nixcloud)

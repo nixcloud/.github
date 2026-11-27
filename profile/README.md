@@ -12,7 +12,10 @@ Integrating Nix into existing development workflows.
 
 - 🦀 [nixcloud/cargo](https://github.com/nixcloud/cargo)
 - 🦀 [nixcloud/libfenix](https://github.com/nixcloud/libfenix)
-- ❖ [Windows fixPath](https://github.com/nixcloud/fixPath)
+- 🦀 [nixcloud/pankat-rs](https://github.com/nixcloud/pankat-rs)
+- ❄️ [nixcloud/tour_of_nix](https://github.com/nixcloud/tour_of_nix)
+- ᗣ  [claude-nix-sandbox](https://github.com/nixcloud/claude-nix-sandbox)
+- ❖ [fixPath](https://github.com/nixcloud/fixPath)
 - 🌐 [libnix blog](https://lastlog.de/blog/timeline.html?filter=series::libnix)
 
 Our work on **libnix** explores how Nix can power existing package managers and build systems, providing:

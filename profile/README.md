@@ -20,7 +20,7 @@ Integrating Nix into existing development workflows.
 
 ### 🌐 Blog
 
-I also like to write at 🌐 [libnix blog](https://lastlog.de/blog/timeline.html?filter=series::libnix) about Nix, Linux and interesting CS concepts.
+I also like to write at 🌐 [blog](https://lastlog.de/blog/timeline.html) about Nix, Linux and interesting CS concepts.
 
 ## 🤝 Get Involved
 
